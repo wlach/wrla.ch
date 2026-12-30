@@ -40,7 +40,9 @@ design is discovered along the way.
 
 I'm aware that there are tons and tons of other projects in the general space of
 "specifications for LLMs", though I feel idr-tools is fairly unique in its simplicity
-and relatively unopinionated nature of how to use it.
+and lack of opinions on how to use it. I use IDRs in a bunch of different ways depending
+on the size of the work and my goals (communication to an LLM, communication to myself,
+and communication to others) and that's totally ok.
 
 ## Review
 
@@ -51,9 +53,12 @@ and commenting on AI-generated diffs (and only the diff).
 
 The main thing I love about this approach is that you can provide feedback in *context*:
 before skepsis I would frequently have long prompts that said something to the effect of
-`(1) this is wrong (2) this other thing is also wrong (3) this other thing in baz.py:42 
-could also be improved...`. It's a bit like reviewing on GitHub, only terser (there's less
-of a need to spare an LLM's feelings) and with a faster feedback loop.
+`(1) this is wrong (2) this other thing is also wrong (3) yet another thing in baz.py:42 could be improved...`.
+
+Skepsis is different. It's a bit like reviewing on GitHub, only terser (there's less of a need
+to spare an LLM's feelings) and with a faster feedback loop. I find it a particularly useful
+step to use skepsis before asking another human to look at my work. Also works great for
+collaborating on an IDR.
 
 I enjoyed using it so much I developed a [small skill](https://github.com/wlach/skepsis-skill) 
 for opening it, which I use almost every day.
